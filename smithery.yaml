@@ -1,0 +1,15 @@
+name: elanbot-saber
+displayName: Elanbot SABER Pre-assessment
+description: >-
+  Saudi SABER / SASO pre-shipment pre-assessment for exporters. Given a product
+  name or HS code, returns which certificates (PC / SC) apply, documents usually
+  missing, and common clearance blockers. Rule-based hints; not an official
+  determination; no guarantee of approval or timing.
+runtime: container
+build:
+  dockerfile: Dockerfile
+  dockerBuildPath: .
+startCommand:
+  type: http
+  port: 8100
+  path: /mcp
