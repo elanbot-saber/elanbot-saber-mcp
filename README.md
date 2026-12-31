@@ -54,6 +54,23 @@ location /api/v1/ { proxy_pass http://127.0.0.1:8100; }
 location /mcp     { proxy_pass http://127.0.0.1:8100; proxy_http_version 1.1; }
 ```
 
+## Security
+
+This repository is guarded on three layers, all verified on 2026-12-31:
+
+1. **2FA on the owning account** — TOTP authenticator enabled, recovery codes issued and stored offline.
+2. **Secrets never live in code** — `.env` (and `.env.*`, `*.pem`, `*.key`, `secrets/`, `config.local.*`, `credentials*.json`) are gitignored; configuration is passed via environment variables. `.env.example` shows variable names only, never values.
+3. **Push protection** — GitHub secret scanning + push protection are enabled on this repository, so an accidental `git push` containing a token is blocked before it lands.
+
+Local pre-check before committing:
+
+```bash
+sh scripts_check_secrets.sh --staged   # staged changes
+sh scripts_check_secrets.sh            # whole history
+```
+
+History audit result (2026-12-31): no token, key or private-key literal found in any commit.
+
 ## Links
 
 - Website: https://elanbot.com
