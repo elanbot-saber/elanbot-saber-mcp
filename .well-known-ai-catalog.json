@@ -1,0 +1,24 @@
+{
+  "specVersion": "0.9",
+  "host": {
+    "displayName": "Elanbot",
+    "identifier": "https://elanbot.com"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:elanbot.com:saber-precheck:mcp",
+      "displayName": "Elanbot SABER Pre-check",
+      "type": "application/mcp-server-card+json",
+      "url": "https://elanbot.com/.well-known/mcp-server-card.json",
+      "description": "Saudi SABER/SASO pre-shipment check: PC or SC certificate needed, documents required, common blockers, next step. Free and rule-based, not an official determination.",
+      "tags": ["saber", "saso", "saudi-arabia", "compliance", "export", "customs", "mcp"],
+      "capabilities": ["saber_precheck", "saber_faq"],
+      "representativeQueries": [
+        "does my bluetooth earphone need SABER certificate for Saudi Arabia",
+        "which documents are required for SABER PC certificate for lighting products",
+        "沙特SABER认证需要哪些资料，我的产品要不要PC证书"
+      ],
+      "updatedAt": "2026-12-31T16:45:00Z"
+    }
+  ]
+}

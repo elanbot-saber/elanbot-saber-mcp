@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "com.elanbot/saber-precheck",
+  "version": "1.0.0",
+  "title": "Elanbot SABER Pre-check",
+  "description": "Saudi SABER/SASO pre-shipment check: PC or SC certificate needed, documents required, common blockers. Free, rule-based, not an official determination.",
+  "websiteUrl": "https://elanbot.com/zh/saber-self-check/",
+  "repository": {
+    "url": "https://github.com/elanbot-saber/elanbot-saber-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://elanbot.com/mcp"
+    }
+  ]
+}
